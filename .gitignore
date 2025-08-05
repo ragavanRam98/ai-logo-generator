@@ -41,7 +41,6 @@ logs/
 
 # Generated Images
 static/image/
-showcase/
 
 # Model Files (for privacy)
 static/Models/*.h5
